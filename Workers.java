@@ -24,11 +24,17 @@ public class Workers {
             ps.setInt(1, 1);
             ps.setString(2, "Akshay");
             ps.setInt(3, 30000);
+            ps.executeUpdate();
             
             ps.setInt(1, 2);
             ps.setString(2, "Kumar");
             ps.setInt(3, 25000);
+            ps.executeUpdate();
  
+            ps.setInt(1, 3);
+            ps.setString(2, "haha");
+            ps.setInt(3, 20000);
+            
             ps.executeUpdate();
  
             System.out.println("Data inserted successfully");
